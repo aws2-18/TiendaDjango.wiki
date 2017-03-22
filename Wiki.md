@@ -81,8 +81,8 @@
 
 <h2>Links de interes</h2>
 <ul>
-<li><a href="https://github.com/aws2-18/Laravel-API/blob/master/routes/api.php">URLS</a></li>
-<li><a href="https://github.com/aws2-18/Laravel-API/blob/master/database/seeds/PuntsWifiSeeder.php">VIEWS</a></li>
-<li><a href="https://github.com/aws2-18/Laravel-API/blob/master/database/migrations/2017_13_11_000000_create_PuntsWifi_table.php">MODELS</a></li>
-<li><a href="https://github.com/aws2-18/Laravel-API/blob/master/punts_wifi.csv">PRODUCTES</a></li>
+<li><a href="https://github.com/aws2-18/TiendaDjango/blob/master/djangodemo/urls.py>URLS</a></li>
+<li><a href="https://github.com/aws2-18/TiendaDjango/blob/master/productes/views.py">VIEWS</a></li>
+<li><a href="https://github.com/aws2-18/TiendaDjango/blob/master/productes/models.py">MODELS</a></li>
+<li><a href="https://github.com/aws2-18/TiendaDjango/tree/master/productes/templates/productes>PRODUCTES</a></li>
 </ul>
